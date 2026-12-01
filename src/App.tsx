@@ -174,7 +174,7 @@ export default function App() {
           headline: ['Building software', 'schools and teams', 'use every day.'],
           description: 'Nine-plus years building web and mobile apps in Python and JavaScript, on Frappe/ERPNext with React and Vue.'
         }}
-        portrait={{ src: `${import.meta.env.BASE_URL}portrait.png`, width: 640, height: 679, alt: 'Junpaul Ian Taga-an, smiling, in glasses and a white polo shirt' }}
+        portrait={{ src: `${import.meta.env.BASE_URL}portrait.png`, width: 640, height: 679, alt: 'Junpaul Ian O. Taga-an, smiling, in glasses and a white polo shirt' }}
         books={PROJECTS}
         bookCard={{ href: '#work', open: 'Open', close: 'Close and show the next project', folio: '1' }}
         letter={{
@@ -289,7 +289,7 @@ export default function App() {
         </Section>
       </div>
 
-      <footer><div className='in'><span>© 2026 Junpaul Ian Taga-an</span><span>Cagayan de Oro City, Philippines</span></div></footer>
+      <footer><div className='in'><span>© 2026 Junpaul Ian O. Taga-an</span><span>Cagayan de Oro City, Philippines</span></div></footer>
     </>
   )
 }
